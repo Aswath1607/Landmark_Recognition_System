@@ -1,12 +1,14 @@
 # Street View: Google Landmark Recognition System
 
+https://colab.research.google.com/drive/1vSoqInOyrarzFichB_CybREUXiFCf7-K?usp=sharing
+
 ## 1. Project Overview
 This project implements an end-to-end **Google Street View Landmark Recognition System** using deep convolutional neural networks (CNNs) in TensorFlow/Keras. Given street-level architectural and landmark imagery, the model learns hierarchical spatial features and classifies images into their corresponding `landmark_id` categories.
 
 The repository includes:
-- **`Landmark_Recognition.ipynb`**: Complete Google Colab notebook replicating the module workflow, including dataset preparation, exploratory data analysis, class balancing (undersampling + oversampling), Keras data augmentation, 5-block CNN training, learning curve diagnostics, and test set evaluation.
-- **`landmark_recognition.py`**: Standalone modular Python script for local or server execution.
-- **`requirements.txt`**: Python package dependencies required to execute the project.
+- **`Landmark_Recognition_System_Landmark_Recognition_GUVI.ipynb`**: Complete Google Colab notebook replicating the module workflow, including dataset preparation, exploratory data analysis, class balancing (undersampling + oversampling), Keras data augmentation, 5-block CNN training, learning curve diagnostics, and test set evaluation.
+- **`Landmark_Recognition_System_landmark_recognition.py`**: Standalone modular Python script for local or server execution.
+- **`Landmark_Recognition_System_requirements.txt`**: Python package dependencies required to execute the project.
 
 ---
 
@@ -49,7 +51,7 @@ The model (`create_model()`) combines real-time geometric/photometric data augme
 ## 4. Steps to Run the Project
 
 ### Option A: Google Colab (Recommended)
-1. Upload `Landmark_Recognition.ipynb` to [Google Colab](https://colab.research.google.com/).
+1. Upload `Landmark_Recognition_System_Landmark_Recognition_GUVI.ipynb` to [Google Colab](https://colab.research.google.com/).
 2. *(Optional)* Enable GPU acceleration via **Runtime → Change runtime type → T4 GPU**.
 3. Click **Runtime → Run all** to execute all cells sequentially.
 4. Once training finishes, press **Ctrl + S** to save all learning curves, confusion matrices, and visual test predictions inside the notebook.
